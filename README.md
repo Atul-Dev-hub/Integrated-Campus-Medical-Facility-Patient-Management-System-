@@ -1,4 +1,6 @@
-# 🏥 College Dispensary Management System
+ 
+
+# Integrated Campus Medical Facility & Patient Management System 
 
 A comprehensive MERN stack-based web application designed to digitalize and simplify dispensary operations within a college environment. This system serves as a centralized platform for managing student health records, medicine inventory, staff tasks, and emergency communications.
 
@@ -108,15 +110,6 @@ To explore the features of the system, you can use the following demo accounts:
 
 ---
 
-## 📸 Screenshots
-
-| Homepage | Admin Dashboard |
-|---|---|
-| ![Homepage](Screenshots/Homepage.jpg) | ![Admin Dashboard](Screenshots/Admin%20Dashboard.jpg) |
-
-| Manage Medicines | Student Profile |
-|---|---|
-| ![Manage Medicines](Screenshots/Manage%20Medicines.jpg) | ![Student Profile](Screenshots/Student%20Profile%20Page.jpg) |
 
 ---
 
