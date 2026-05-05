@@ -1,0 +1,12 @@
+{
+    "name": "college-dispensary-management",
+    "version": "1.0.0",
+    "description": "Root package to manage backend and frontend",
+    "scripts": {
+        "dev:backend": "npm run dev --prefix backEnd",
+        "dev:frontend": "npm run dev --prefix frontendDispensary",
+        "dev": "start npm run dev:backend && start npm run dev:frontend",
+        "start": "npm run dev",
+        "install:all": "npm install --prefix backEnd && npm install --prefix frontendDispensary"
+    }
+}
